@@ -5,7 +5,10 @@ An interactive Power BI dashboard built as my graduation project for the **NTI D
 
 ## Live Demo & Portfolio
 * **Project Video (YouTube):** [Watch Demo](https://youtu.be/SA10P-sgzKM)
-* **Full Portfolio (Notion): *https://fuchsia-lily-11d.notion.site/Mariam-Alaa-Data-Portfolio-43f97e6892468085b6aec00c0d0c99bc?source=copy_link
+* **Full Portfolio (Notion):** [Mariam Alaa Data Portfolio](https://fuchsia-lily-11d.notion.site/Mariam-Alaa-Data-Portfolio-43f97e6892468085b6aec00c0d0c99bc?source=copy_link)
+* **Power BI File (.pbix):** [Download from Google Drive](https://drive.google.com/file/d/1pvO8iRF8mRQ3WbqRcCXx9QTNs7aXfuq3/view?usp=sharing)
+
+
 
 ## Tools Used
 * Power BI Desktop (Power Query, Data Modeling, Star Schema, DAX)
